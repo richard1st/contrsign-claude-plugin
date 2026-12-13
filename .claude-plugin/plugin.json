@@ -1,9 +1,11 @@
 {
   "name": "contrsign",
+  "displayName": "ContrSign",
   "version": "1.0.0",
   "description": "Work in your ContrSign contractor CRM from Claude: the ContrSign connector plus skills for the everyday work — planning the day, leads and appointments, estimates and contracts, following up, getting paid, job costs, bids and the numbers.",
   "author": { "name": "IntellManager LLC", "url": "https://contrsign.com" },
   "homepage": "https://contrsign.com",
+  "repository": "https://github.com/richard1st/contrsign-claude-plugin",
   "keywords": ["crm", "contractors", "construction", "estimates", "invoices"],
   "documentationUrl": "https://contrsign.com/support/assistants",
   "supportUrl": "https://contrsign.com/support",
