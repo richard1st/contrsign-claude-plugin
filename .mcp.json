@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "contrsign": {
+      "type": "http",
+      "url": "https://contrsign.com/api/mcp"
+    }
+  }
+}
