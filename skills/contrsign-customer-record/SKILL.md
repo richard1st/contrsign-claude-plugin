@@ -1,6 +1,6 @@
 ---
 name: contrsign-customer-record
-description: Use when someone asks about one customer in ContrSign — who they are, what has happened so far, what was last said and what comes next — or wants the customer's record kept up to date: a corrected phone, email or address, another contact, a note, a changed status, or the files on the record.
+description: Use when someone asks about one customer in ContrSign — who they are, what has happened so far, what was last said and what comes next — or wants the customer's record kept up to date — a corrected phone, email or address, another contact, a note, a changed status, or the files on the record.
 ---
 
 # One customer's record in ContrSign

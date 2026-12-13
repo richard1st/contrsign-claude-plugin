@@ -13,7 +13,7 @@ first; change nothing unless they ask.
 1. **Customers waiting for an answer.** `list_customer_messages` with
    `unhandledOnly: true`. These go first: someone is waiting.
 2. **Visits.** `list_upcoming_appointments` (default is the office's today
-   and tomorrow; pass `days` for a longer look). Each row says whether the
+   and tomorrow; set `days` for a longer look). Each row says whether the
    customer confirmed. `onlyUnconfirmed: true` lists just the ones to chase.
 3. **Follow-ups.** `list_followups` with `date` set to the office's today,
    and again with `status: "PENDING"` and `toDate` set to the office's
